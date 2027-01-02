@@ -1,0 +1,264 @@
+{
+  "python": "3.11",
+  "abi": "arm64-v8a",
+  "packages": [
+    "requests",
+    "openai",
+    "mcp"
+  ],
+  "bundle": {
+    "name": "wheelhouse.zip",
+    "size": 7035599,
+    "sha256": "90ab75dafbc26262339dc6e1b92401941c02e5ee8e1f585dd1aab13e15567ae5"
+  },
+  "files": [
+    {
+      "name": "annotated_types-0.9.0-py3-none-any.whl",
+      "size": 13501,
+      "sha256": "aaec44242fa1ca64010f6ee8b9f5c19108ad9d0ffed1bdf51a6676c639261ed0",
+      "distribution": "annotated-types",
+      "version": "0.9.0"
+    },
+    {
+      "name": "anyio-4.9.0-py3-none-any.whl",
+      "size": 100916,
+      "sha256": "9f76d541cad6e36af7beb62e978876f3b41e3e04f2c1fbf0884604c0a9c4d93c",
+      "distribution": "anyio",
+      "version": "4.9.0"
+    },
+    {
+      "name": "certifi-2026.11.20-py3-none-any.whl",
+      "size": 127913,
+      "sha256": "7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f",
+      "distribution": "certifi",
+      "version": "2026.11.20"
+    },
+    {
+      "name": "charset_normalizer-3.5.3-py3-none-any.whl",
+      "size": 68878,
+      "sha256": "96e268b0cbda016ac519513294fcd17032264085b600abaac58b93049477e132",
+      "distribution": "charset-normalizer",
+      "version": "3.5.3"
+    },
+    {
+      "name": "click-8.5.1-py3-none-any.whl",
+      "size": 126163,
+      "sha256": "8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37",
+      "distribution": "click",
+      "version": "8.5.1"
+    },
+    {
+      "name": "colorama-0.4.6-py2.py3-none-any.whl",
+      "size": 25335,
+      "sha256": "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6",
+      "distribution": "colorama",
+      "version": "0.4.6"
+    },
+    {
+      "name": "distro-1.9.0-py3-none-any.whl",
+      "size": 20277,
+      "sha256": "7bffd925d65168f85027d8da9af6bddab658135b840670a223589bc0c8ef02b2",
+      "distribution": "distro",
+      "version": "1.9.0"
+    },
+    {
+      "name": "h11-0.16.0-py3-none-any.whl",
+      "size": 37515,
+      "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86",
+      "distribution": "h11",
+      "version": "0.16.0"
+    },
+    {
+      "name": "httpcore-1.0.9-py3-none-any.whl",
+      "size": 78784,
+      "sha256": "2d400746a40668fc9dec9810239072b40b4484b640a8c38fd654a024c7a1bf55",
+      "distribution": "httpcore",
+      "version": "1.0.9"
+    },
+    {
+      "name": "httpx-0.28.1-py3-none-any.whl",
+      "size": 73517,
+      "sha256": "d909fcccc110f8c7faf814ca82a9a4d816bc5a6dbfea25d6591d6985b8ba59ad",
+      "distribution": "httpx",
+      "version": "0.28.1"
+    },
+    {
+      "name": "httpx_sse-0.4.0-py3-none-any.whl",
+      "size": 7819,
+      "sha256": "f329af6eae57eaa2bdfd962b42524764af68075ea87370a2de920af5341e318f",
+      "distribution": "httpx-sse",
+      "version": "0.4.0"
+    },
+    {
+      "name": "idna-3.22-py3-none-any.whl",
+      "size": 70668,
+      "sha256": "31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4",
+      "distribution": "idna",
+      "version": "3.22"
+    },
+    {
+      "name": "jiter-0.10.0-cp311-cp311-android_24_arm64_v8a.whl",
+      "size": 297518,
+      "sha256": "400ad3d4aba97e9f7d03e2fb8bf5948413485a31ed00c0da58661ba2f84f9820",
+      "distribution": "jiter",
+      "version": "0.10.0"
+    },
+    {
+      "name": "mcp-1.9.4-py3-none-any.whl",
+      "size": 130232,
+      "sha256": "7fcf36b62936adb8e63f89346bccca1268eeca9bf6dfb562ee10b1dfbda9dac0",
+      "distribution": "mcp",
+      "version": "1.9.4"
+    },
+    {
+      "name": "openai-1.82.0-py3-none-any.whl",
+      "size": 720412,
+      "sha256": "8c40647fea1816516cb3de5189775b30b5f4812777e40b8768f361f232b61b30",
+      "distribution": "openai",
+      "version": "1.82.0"
+    },
+    {
+      "name": "pip-26.3.1-py3-none-any.whl",
+      "size": 1951159,
+      "sha256": "5a08f47025d7d2502ca1434017098ba9ad26ab253cbfde8065aa4accc0d22afb",
+      "distribution": "pip",
+      "version": "26.3.1"
+    },
+    {
+      "name": "pydantic-2.11.10-py3-none-any.whl",
+      "size": 444823,
+      "sha256": "802a655709d49bd004c31e865ef37da30b540786a46bfce02333e0e24b5fe29a",
+      "distribution": "pydantic",
+      "version": "2.11.10"
+    },
+    {
+      "name": "pydantic_core-2.33.2-cp311-cp311-android_24_arm64_v8a.whl",
+      "size": 2119875,
+      "sha256": "1b63f2bb10bbfd53298666fcfb03ae3fa80c2c0e1045b6fc841709fb69610658",
+      "distribution": "pydantic-core",
+      "version": "2.33.2"
+    },
+    {
+      "name": "pydantic_settings-2.10.1-py3-none-any.whl",
+      "size": 45235,
+      "sha256": "a60952460b99cf661dc25c29c0ef171721f98bfcb52ef8d9ea4c943d7c8cc796",
+      "distribution": "pydantic-settings",
+      "version": "2.10.1"
+    },
+    {
+      "name": "python_dotenv-1.2.5-py3-none-any.whl",
+      "size": 25450,
+      "sha256": "073c49d7fb901a4825ab4a42bb8c4b18e1a13b7b920344888a6f40dc1f9ae300",
+      "distribution": "python-dotenv",
+      "version": "1.2.5"
+    },
+    {
+      "name": "python_multipart-0.0.37-py3-none-any.whl",
+      "size": 33830,
+      "sha256": "d5b93904aa435d764f9fe8136daf870671aeaba51655be8c1112131bfe8369cd",
+      "distribution": "python-multipart",
+      "version": "0.0.37"
+    },
+    {
+      "name": "requests-2.34.2-py3-none-any.whl",
+      "size": 73075,
+      "sha256": "2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0",
+      "distribution": "requests",
+      "version": "2.34.2"
+    },
+    {
+      "name": "sniffio-1.3.1-py3-none-any.whl",
+      "size": 10235,
+      "sha256": "2f6da418d1f1e0fddd844478f41680e794e6051915791a034ff65e5f100525a2",
+      "distribution": "sniffio",
+      "version": "1.3.1"
+    },
+    {
+      "name": "sse_starlette-2.3.6-py3-none-any.whl",
+      "size": 10606,
+      "sha256": "d49a8285b182f6e2228e2609c350398b2ca2c36216c2675d875f81e93548f760",
+      "distribution": "sse-starlette",
+      "version": "2.3.6"
+    },
+    {
+      "name": "starlette-0.47.2-py3-none-any.whl",
+      "size": 72984,
+      "sha256": "c5847e96134e5c5371ee9fac6fdf1a67336d5815e09eb2a01fdb57a351ef915b",
+      "distribution": "starlette",
+      "version": "0.47.2"
+    },
+    {
+      "name": "tqdm-4.70.2-py3-none-any.whl",
+      "size": 80326,
+      "sha256": "5420da0446299e28e4ffacbf567e78f76c304202c830ce2d8333284137ec592e",
+      "distribution": "tqdm",
+      "version": "4.70.2"
+    },
+    {
+      "name": "typing_extensions-4.16.0-py3-none-any.whl",
+      "size": 45571,
+      "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+      "distribution": "typing-extensions",
+      "version": "4.16.0"
+    },
+    {
+      "name": "typing_inspection-0.4.5-py3-none-any.whl",
+      "size": 14874,
+      "sha256": "bc210535442b39e1bf2805e0c7a17dfd6a4ace760c84c7f7d16245d23a6b1c39",
+      "distribution": "typing-inspection",
+      "version": "0.4.5"
+    },
+    {
+      "name": "urllib3-2.8.1-py3-none-any.whl",
+      "size": 137362,
+      "sha256": "12e17a1ecf5a4b92c85b50e43c624b039033bf0ffadb98f77cd8e53fa57b0435",
+      "distribution": "urllib3",
+      "version": "2.8.1"
+    },
+    {
+      "name": "uvicorn-0.35.0-py3-none-any.whl",
+      "size": 66406,
+      "sha256": "197535216b25ff9b785e29a0b79199f55222193d47f820816e7da751e9bc8d4a",
+      "distribution": "uvicorn",
+      "version": "0.35.0"
+    }
+  ],
+  "scripts": [
+    {
+      "name": "ncl_pip.py",
+      "size": 6606,
+      "sha256": "4296052c88336df931ffbbc6025ca4aa5ec37341547aaaf87d44c71cdc6a5ae3"
+    },
+    {
+      "name": "pip_entry.py",
+      "size": 778,
+      "sha256": "b1a850bf16a94a99e952f98543c596eec652a6ed877fa991fc0a81ddafd6911b"
+    },
+    {
+      "name": "runtime_tests.py",
+      "size": 9893,
+      "sha256": "a9198049356dad7b0407cbbd7a9fb6fada4ce0ec3d6ac0772c90645a2722622e"
+    }
+  ],
+  "requirements_lock": "annotated-types==0.9.0 --hash=sha256:aaec44242fa1ca64010f6ee8b9f5c19108ad9d0ffed1bdf51a6676c639261ed0\nanyio==4.9.0 --hash=sha256:9f76d541cad6e36af7beb62e978876f3b41e3e04f2c1fbf0884604c0a9c4d93c\ncertifi==2026.11.20 --hash=sha256:7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f\ncharset-normalizer==3.5.3 --hash=sha256:96e268b0cbda016ac519513294fcd17032264085b600abaac58b93049477e132\nclick==8.5.1 --hash=sha256:8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37\ncolorama==0.4.6 --hash=sha256:4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6\ndistro==1.9.0 --hash=sha256:7bffd925d65168f85027d8da9af6bddab658135b840670a223589bc0c8ef02b2\nh11==0.16.0 --hash=sha256:63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86\nhttpcore==1.0.9 --hash=sha256:2d400746a40668fc9dec9810239072b40b4484b640a8c38fd654a024c7a1bf55\nhttpx==0.28.1 --hash=sha256:d909fcccc110f8c7faf814ca82a9a4d816bc5a6dbfea25d6591d6985b8ba59ad\nhttpx-sse==0.4.0 --hash=sha256:f329af6eae57eaa2bdfd962b42524764af68075ea87370a2de920af5341e318f\nidna==3.22 --hash=sha256:31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4\njiter==0.10.0 --hash=sha256:400ad3d4aba97e9f7d03e2fb8bf5948413485a31ed00c0da58661ba2f84f9820\nmcp==1.9.4 --hash=sha256:7fcf36b62936adb8e63f89346bccca1268eeca9bf6dfb562ee10b1dfbda9dac0\nopenai==1.82.0 --hash=sha256:8c40647fea1816516cb3de5189775b30b5f4812777e40b8768f361f232b61b30\npip==26.3.1 --hash=sha256:5a08f47025d7d2502ca1434017098ba9ad26ab253cbfde8065aa4accc0d22afb\npydantic==2.11.10 --hash=sha256:802a655709d49bd004c31e865ef37da30b540786a46bfce02333e0e24b5fe29a\npydantic-core==2.33.2 --hash=sha256:1b63f2bb10bbfd53298666fcfb03ae3fa80c2c0e1045b6fc841709fb69610658\npydantic-settings==2.10.1 --hash=sha256:a60952460b99cf661dc25c29c0ef171721f98bfcb52ef8d9ea4c943d7c8cc796\npython-dotenv==1.2.5 --hash=sha256:073c49d7fb901a4825ab4a42bb8c4b18e1a13b7b920344888a6f40dc1f9ae300\npython-multipart==0.0.37 --hash=sha256:d5b93904aa435d764f9fe8136daf870671aeaba51655be8c1112131bfe8369cd\nrequests==2.34.2 --hash=sha256:2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0\nsniffio==1.3.1 --hash=sha256:2f6da418d1f1e0fddd844478f41680e794e6051915791a034ff65e5f100525a2\nsse-starlette==2.3.6 --hash=sha256:d49a8285b182f6e2228e2609c350398b2ca2c36216c2675d875f81e93548f760\nstarlette==0.47.2 --hash=sha256:c5847e96134e5c5371ee9fac6fdf1a67336d5815e09eb2a01fdb57a351ef915b\ntqdm==4.70.2 --hash=sha256:5420da0446299e28e4ffacbf567e78f76c304202c830ce2d8333284137ec592e\ntyping-extensions==4.16.0 --hash=sha256:481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8\ntyping-inspection==0.4.5 --hash=sha256:bc210535442b39e1bf2805e0c7a17dfd6a4ace760c84c7f7d16245d23a6b1c39\nurllib3==2.8.1 --hash=sha256:12e17a1ecf5a4b92c85b50e43c624b039033bf0ffadb98f77cd8e53fa57b0435\nuvicorn==0.35.0 --hash=sha256:197535216b25ff9b785e29a0b79199f55222193d47f820816e7da751e9bc8d4a\n",
+  "native_builds": [
+    {
+      "source": "https://files.pythonhosted.org/packages/ee/9d/ae7ddb4b8ab3fb1b51faf4deb36cb48a4fbbd7cb36bad6a5fca4741306f7/jiter-0.10.0.tar.gz",
+      "source_sha256": "07a7142c38aacc85194391108dc91b5b57093c978a9932bd86a36862759d9500",
+      "wheel": "jiter-0.10.0-cp311-cp311-android_24_arm64_v8a.whl",
+      "wheel_sha256": "400ad3d4aba97e9f7d03e2fb8bf5948413485a31ed00c0da58661ba2f84f9820",
+      "target": "aarch64-linux-android",
+      "python": "3.11",
+      "native_source_build": true
+    },
+    {
+      "source": "https://files.pythonhosted.org/packages/ad/88/5f2260bdfae97aabf98f1778d43f69574390ad787afb646292a638c923d4/pydantic_core-2.33.2.tar.gz",
+      "source_sha256": "7cb8bc3605c29176e1b105350d2e6474142d7c1bd1d9327c4a9bdb46bf827acc",
+      "wheel": "pydantic_core-2.33.2-cp311-cp311-android_24_arm64_v8a.whl",
+      "wheel_sha256": "1b63f2bb10bbfd53298666fcfb03ae3fa80c2c0e1045b6fc841709fb69610658",
+      "target": "aarch64-linux-android",
+      "python": "3.11",
+      "native_source_build": true
+    }
+  ]
+}
