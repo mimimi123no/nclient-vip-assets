@@ -6,6 +6,7 @@ and do not treat this experimental wrapper as a general-purpose package manager.
 Only a complete, pinned GitHub wheel bundle is accepted, with hashes required.
 """
 import contextlib
+import builtins
 import hashlib
 import importlib
 import io
@@ -91,6 +92,10 @@ def install(request):
     pip_report = stage / 'pip-report.json'
     output = Capture()
     old_argv, old_path, old_env = sys.argv[:], sys.path[:], dict(os.environ)
+    old_meta_path, old_path_hooks = sys.meta_path[:], sys.path_hooks[:]
+    old_importer_cache = dict(sys.path_importer_cache)
+    old_import = builtins.__import__
+    old_exception_hook, old_unraisable_hook = sys.excepthook, sys.unraisablehook
     root_logger = logging.getLogger()
     logger_state = [(logger, list(logger.handlers), logger.level, logger.disabled, logger.propagate)
                     for logger in [root_logger] + [entry for entry in logging.Logger.manager.loggerDict.values()
@@ -116,11 +121,22 @@ def install(request):
                 exit_code = exc.code if isinstance(exc.code, int) else (0 if exc.code is None else 1)
     finally:
         sys.argv[:], sys.path[:] = old_argv, old_path
+        sys.meta_path[:], sys.path_hooks[:] = old_meta_path, old_path_hooks
+        sys.path_importer_cache.clear()
+        sys.path_importer_cache.update(old_importer_cache)
+        builtins.__import__ = old_import
+        sys.excepthook, sys.unraisablehook = old_exception_hook, old_unraisable_hook
         os.environ.clear()
         os.environ.update(old_env)
         for logger, handlers, level, disabled, propagate in logger_state:
             logger.handlers[:], logger.level = handlers, level
             logger.disabled, logger.propagate = disabled, propagate
+        previous_loggers = {id(entry[0]) for entry in logger_state}
+        for logger in logging.Logger.manager.loggerDict.values():
+            if isinstance(logger, logging.Logger) and id(logger) not in previous_loggers:
+                logger.handlers.clear()
+                logger.setLevel(logging.NOTSET)
+                logger.disabled, logger.propagate = False, True
         logging.disable(old_disable)
         for name in list(sys.modules):
             if name == 'pip' or name.startswith('pip.'): sys.modules.pop(name, None)
